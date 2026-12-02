@@ -1,0 +1,2 @@
+# === TIMER FREQUENCY ===
+CONFIG_HZ_300=y
